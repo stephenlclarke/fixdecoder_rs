@@ -3,6 +3,9 @@
 
 ---
 
+[![Platform: macOS · ARM64 and Intel](https://img.shields.io/badge/apple-macOS%20%C2%B7%20ARM64%20and%20Intel-lightgrey?logo=apple&logoColor=white)](#quick-start)
+[![Platform: Windows x86-64](https://img.shields.io/badge/windows-x86--64-lightgrey?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOSAxOSI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDBoOXY5SDB6bTEwIDBoOXY5aC05ek0wIDEwaDl2OUgwem0xMCAwaDl2OWgtOXoiLz48L3N2Zz4%3D)](#quick-start)
+[![Platform: Linux x86-64 · ARM64](https://img.shields.io/badge/linux-x86--64%20%C2%B7%20ARM64-lightgrey?logo=linux)](#quick-start)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_fixdecoder_rs&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_fixdecoder_rs)
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_fixdecoder_rs&metric=bugs)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_fixdecoder_rs)
 [![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=stephenlclarke_fixdecoder_rs&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=stephenlclarke_fixdecoder_rs)
